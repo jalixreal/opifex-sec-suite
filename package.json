@@ -1,0 +1,13 @@
+{
+  "name": "opifex-sec-suite",
+  "version": "1.0.0",
+  "description": "OPİFEX SEC SUITE - Tüm Opifex siber güvenlik ve gizlilik araçlarını tek komutta toplayan çatı CLI",
+  "main": "opifex.js",
+  "bin": {
+    "opifex": "./opifex.js"
+  },
+  "author": "jalixreal",
+  "homepage": "https://opifex.com.tr/",
+  "license": "MIT",
+  "type": "commonjs"
+}
